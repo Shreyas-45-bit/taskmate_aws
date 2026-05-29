@@ -1,0 +1,1 @@
+{"OriginAccessControlConfig":{"Description":"OAC for TaskMate S3 bucket","Name":"TaskMateOAC-taskmate-ui-shreyas-12698","OriginAccessControlOriginType":"s3","SigningBehavior":"always","SigningProtocol":"sigv4"}}
